@@ -1,0 +1,10 @@
+{
+  "framework": null,
+  "installCommand": "cd frontend && yarn install",
+  "buildCommand": "cd frontend && DISABLE_VISUAL_EDITS=true DISABLE_EMERGENT_OVERLAY=true yarn build",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://GANTI-DENGAN-URL-BACKEND/api/:path*" },
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
