@@ -1,0 +1,222 @@
+{
+  "project_name": "ProyekHub",
+  "app_type": "dashboard",
+  "locale": "id-ID",
+  "currency": "IDR",
+  "design_concept": "Executive Dark Cockpit & Tactical Precision for MEP Hospital Contracting (Hybrid Project Control & Financial Command)",
+  "emotional_tone": "High-authority, rigorous financial telemetry, surgical clarity, industrial MEP confidence",
+  "theme": "dark_default_with_light_support",
+  "typography": {
+    "font_heading": "'Plus Jakarta Sans Variable', sans-serif",
+    "font_body": "'Plus Jakarta Sans Variable', sans-serif",
+    "font_mono": "'JetBrains Mono Variable', monospace",
+    "scale_px": {
+      "display": 48,
+      "h1": 36,
+      "h2": 28,
+      "h3": 20,
+      "h4": 18,
+      "body": 15,
+      "caption": 14
+    },
+    "font_import": "@import \"@fontsource-variable/plus-jakarta-sans\";\n@import \"@fontsource-variable/jetbrains-mono\";",
+    "hierarchy_rules": "All numerical data (RAB prices, volume, actual cost, variance, profit/loss, percentages, progress metrics) MUST be formatted with JetBrains Mono font-mono and font-variant-numeric: tabular-nums. Indonesian currency format 'Rp X.XXX.XXX' with standard dot thousand separators and comma decimals. Headings use tight letter-spacing tracking-tight."
+  },
+  "colors": {
+    "palette_name": "MEP Obsidian Cockpit with Pulse Magenta & Tactical Status",
+    "accent": "#E11D48",
+    "on_accent": "#FFFFFF",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0B0F17",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "sidebar",
+        "kind": "solid",
+        "bg": "#070A10",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#111827",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "panel_secondary",
+        "kind": "solid",
+        "bg": "#1E293B",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#CBD5E1"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569"
+      },
+      {
+        "name": "kpi_card_profit",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#ECFDF5",
+        "on_bg_muted": "#A7F3D0"
+      },
+      {
+        "name": "kpi_card_loss",
+        "kind": "solid",
+        "bg": "#4C0519",
+        "on_bg": "#FFF1F2",
+        "on_bg_muted": "#FECDD3"
+      },
+      {
+        "name": "kpi_card_accent",
+        "kind": "solid",
+        "bg": "#1E1B4B",
+        "on_bg": "#EEF2FF",
+        "on_bg_muted": "#C7D2FE"
+      },
+      {
+        "name": "table_header",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#E2E8F0",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "table_group_row",
+        "kind": "solid",
+        "bg": "#1E293B",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#CBD5E1"
+      },
+      {
+        "name": "table_subgroup_row",
+        "kind": "solid",
+        "bg": "#151F30",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "glass_header",
+        "kind": "glass",
+        "contrast_against": "#111827",
+        "guarantee": "backdrop-blur-xl bg-[#0B0F17]/85 border-b border-slate-800/80 shadow-md",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "modal_overlay",
+        "kind": "glass",
+        "contrast_against": "#05070B",
+        "guarantee": "backdrop-blur-md bg-black/75",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      }
+    ],
+    "telemetry_tokens": {
+      "mep_electrical": "#38BDF8",
+      "mep_mechanical": "#FB923C",
+      "mep_plumbing": "#34D399",
+      "mep_gas_medis": "#A78BFA",
+      "status_laba": "#10B981",
+      "status_rugi": "#F43F5E",
+      "status_overbudget": "#EF4444",
+      "status_ontrack": "#10B981",
+      "status_warning": "#F59E0B",
+      "brand_magenta": "#E11D48",
+      "brand_magenta_subtle": "#881337"
+    }
+  },
+  "entry_surfaces": {
+    "/": "dark executive cockpit dashboard with top KPI metrics ribbon, financial variance telemetry, active MEP hospital projects table, and profit/loss charts",
+    "/login": "executive single-tenant access gate with branded dark background, MEP hospital contractor positioning panel on left, and quick access auth card on right",
+    "/projects": "tactical projects registry with status filters, hospital badges, budget burn rates, progress gauges, and rapid project creator drawer",
+    "/projects/:id": "multi-tab project cockpit containing Ringkasan Eksekutif, Builder RAB Hierarkis, Alokasi & Pemakaian Bahan, Transaksi Biaya Aktual, Survei Progres, and Laba/Rugi",
+    "/projects/:id/rab": "hierarchical work breakdown structure (WBS) table with Group/Subgroup/Work Items, inline volume/unit/unit-price computation, and live subtotal aggregation",
+    "/projects/:id/materials": "material allocation & usage tracking ledger with planned vs allocated vs consumed balances and cost variances",
+    "/projects/:id/actual-costs": "expense ledger grouped by material, tenaga kerja, subkontraktor, and operasional with item/group mapping",
+    "/projects/:id/progress": "physical progress surveying board with baseline vs actual progress %, weighted completion calculator, and milestone checkpoints",
+    "/projects/:id/profit-loss": "financial variance report showing Nilai Kontrak vs RAB Rencana vs Realisasi Biaya Aktual vs Deviasi Laba/Rugi Gross & Netto"
+  },
+  "visual_enhancers": {
+    "borders": "1px solid rgba(255, 255, 255, 0.08) on dark surfaces with subtle inner highlight",
+    "cards": "Sharp to subtle 8px radius (rounded-lg) with layered ambient drop shadows shadow-[0_4px_20px_rgba(0,0,0,0.4)]",
+    "glow_elements": "Subtle neon telemetry indicators for hospital critical systems (Gas Medis, Ruang Operasi HVAC, Genset Darurat, Cleanroom Plumbing)",
+    "badges": "Pill-shaped or micro-square badges with high contrast background and uppercase font-mono tracking-wider text",
+    "tables": "High density, zebra striping on subgroups, collapsible WBS rows with expand/collapse chevron, sticky header with summary subtotal bars"
+  },
+  "grids": {
+    "dashboard_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6",
+    "charts_grid": "grid grid-cols-1 lg:grid-cols-12 gap-6 mb-6",
+    "rab_split_view": "grid grid-cols-1 xl:grid-cols-12 gap-6",
+    "workflow_stepper": "grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mb-6"
+  },
+  "motion": {
+    "transitions": "transition-colors duration-150 ease-out, transition-opacity duration-150 ease-out, transition-transform duration-150 ease-out",
+    "reduced_motion_rule": "Wrap motion effects in prefers-reduced-motion media query or fallback to clean static opacity transitions",
+    "table_animation": "Micro fade-in for expanding sub-groups, smooth progress bar value changes"
+  },
+  "accessibility": {
+    "apca_contrast": "All text tokens strictly surpass 4.5:1 on their respective parent surface. Light text #F8FAFC on #111827 is 14.5:1.",
+    "testing_attributes": "All interactive elements, input fields, modals, table rows, and KPI cards MUST include kebab-case data-testid attributes",
+    "tabular_numbers": "Always enable font-mono or tabular-nums for numeric columns to maintain vertical decimal alignment",
+    "keyboard_nav": "Focus-visible ring: focus-visible:ring-2 focus-visible:ring-rose-500 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900"
+  },
+  "image_urls": {
+    "mep_blueprint_concept": {
+      "url": "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxtZXAlMjBlbGVjdHJpY2FsJTIwcGx1bWJpbmd8ZW58MHx8fHwxNzk3MzE5MTIzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Industrial MEP piping and HVAC installation systems",
+      "category": "project_banner"
+    },
+    "mep_electrical_cable": {
+      "url": "https://images.unsplash.com/photo-1608574839637-2f7d0290d01d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwzfHxtZXAlMjBlbGVjdHJpY2FsJTIwcGx1bWJpbmd8ZW58MHx8fHwxNzk3MzE5MTIzfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Electrical cable ladder rack system for hospital infrastructure",
+      "category": "project_detail"
+    },
+    "hospital_exterior_construction": {
+      "url": "https://images.pexels.com/photos/36266499/pexels-photo-36266499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Hospital medical center building under development and MEP fitting",
+      "category": "project_showcase"
+    }
+  },
+  "component_structure": {
+    "app_shell": "frontend/src/App.tsx",
+    "css_entry": "frontend/src/index.css",
+    "sidebar_nav": "frontend/src/components/layout/AppSidebar.tsx",
+    "top_cockpit_bar": "frontend/src/components/layout/ExecutiveTopBar.tsx",
+    "executive_kpi_cards": "frontend/src/components/dashboard/ExecutiveKpiGrid.tsx",
+    "rab_builder": "frontend/src/components/rab/RabBuilderTable.tsx",
+    "rab_modal_item": "frontend/src/components/rab/RabItemDialog.tsx",
+    "actual_cost_recorder": "frontend/src/components/costs/ActualCostLedger.tsx",
+    "material_allocation_tracker": "frontend/src/components/materials/MaterialControlBoard.tsx",
+    "progress_survey_tracker": "frontend/src/components/progress/ProgressSurveyBoard.tsx",
+    "profit_loss_matrix": "frontend/src/components/reports/ProfitLossReport.tsx",
+    "six_steps_guide": "frontend/src/components/shared/SixStepWorkflowGuide.tsx"
+  },
+  "instructions_to_main_agent": [
+    "1. IMPLEMENT FULL BAHASA INDONESIA TERMINOLOGY throughout the entire app without English placeholders: e.g., 'Rencana Anggaran Biaya (RAB)', 'Nilai Kontrak', 'Realisasi Biaya Aktual', 'Deviasi Anggaran', 'Progres Fisik', 'Laba / Rugi Kotor', 'Sub Total Grup Pekerjaan', 'Satuan (m1, m2, m3, ttk, unit, ls)', 'Harga Satuan', 'Volume', 'Alokasi Bahan', 'Tenaga Kerja', 'Subkontraktor'.",
+    "2. PRE-SEED 4+ REALISTIC MEP HOSPITAL PROJECTS in backend/seed.py: e.g., 'RSUD Kardiovaskular Graha Medika (Sistem HVAC Cleanroom & Gas Medis Sentral)', 'RS Hermina Tower 8 (Instalasi Genset 2000kVA & Trafo Distribusi)', 'RSUP Siloam Cikarang (Plumbing & Sistem Pengolahan Air Limbah IPAL)', 'RS Ibu & Anak Permata (Instalasi Fire Hydrant, Sprinkler & Nurse Call System)'.",
+    "3. BUILD COMPLETE 6-STEP WORKFLOW ('Enam Langkah Proyek Siap Dipantau'): 1) Buat Proyek -> 2) Susun RAB Hierarkis -> 3) Alokasi Bahan -> 4) Catat Biaya Aktual -> 5) Pantau Progres Survei -> 6) Laporan Laba/Rugi & Penyelesaian.",
+    "4. RAB BUILDER MUST SUPPORT HIERARCHICAL WBS: Grup Pekerjaan (e.g., 'A. PEKERJAAN MEKANIKAL HVAC', 'B. PEKERJAAN ELEKTRIKAL TEGANGAN RENDAH') -> Sub Grup (e.g., '1. Chiller & Ducting Ruang Operasi') -> Item Pekerjaan (Deskripsi, Volume, Satuan, Harga Satuan, Total otomatis). Inline editing and rapid addition must recalculate total RAB instantly.",
+    "5. ACTUAL COST RECORDING ('Transaksi Terkelompok per Proyek'): Enable recording expenses categorized into Material, Tenaga Kerja, Alat/Subkon, and Operasional, mapped directly to specific RAB groups and items.",
+    "6. PROGRESS SURVEY ('Pantau Progres, Baca Hasilnya'): Percentage slider/stepper per work item (0-100%) that aggregates automatically into weighted project progress %, comparing baseline planned % vs actual %.",
+    "7. PROFIT/LOSS & VARIANCE COCKPIT: Side-by-side comparison cards and interactive Recharts visualizations showing: Nilai Kontrak vs Total RAB Rencana vs Realisasi Aktual vs Proyeksi Laba/Rugi Bersih with profit margin % badge.",
+    "8. SIMPLE 1-ACCOUNT AUTH: Single-click instant demo login with pre-configured 'Direktur Operasional MEP / Project Director' credentials and fast session setup.",
+    "9. EXPORT & PRINT COCKPIT: One-click export to printable/PDF summary or Excel format for RAB and Executive Financial Report."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "Dark colors must feel rich and solid (Obsidian #0B0F17, Slate #111827), never murky low-contrast gray gradients.",
+    "Add 'data-testid' to every button, input, tab, dialog, and key metric for robust end-to-end automated testing.",
+    "Use JetBrains Mono for all numeric currency, percentage, and tabular numbers with explicit thousand separators.",
+    "Never use raw transparent header backgrounds; use crystal glassmorphism backdrop-blur-xl bg-slate-900/85.",
+    "Avoid generic AI slop icons or emojis; use Lucide-react icons with precise MEP metaphors (Wrench, Zap, Activity, ShieldAlert, Layers, TrendingUp, Calculator, Building2, HardHat, FileSpreadsheet)."
+  ]
+}
